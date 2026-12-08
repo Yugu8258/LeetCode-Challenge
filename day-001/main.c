@@ -117,6 +117,7 @@ int main(void)
 
     /* %zu 用于标准打印 size_t 类型的无符号十进制数 */
     printf("All %zu matrix test cases passed.\n", total);
+
     return 0;
 }
 
